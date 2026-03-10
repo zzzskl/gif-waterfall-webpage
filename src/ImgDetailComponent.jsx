@@ -31,11 +31,11 @@ function ImgDetailComponent() {
   showP1Error = renderPhase === 1 && errMessage[renderPhase];
   //visual value: showLoading, showDetail
   let showLoading, showDetail;
-  showLoading = renderPhase === 1 && !errMessage.length;
+  showLoading = renderPhase !== 2 && errMessage.length===0;
   showDetail = renderPhase >= 1 && !errMessage[0];
   //visual value: showImg
   let showImg;
-  showImg = renderPhase === 2 && !errMessage.length;
+  showImg = renderPhase === 2 && errMessage.length===0;
 
   useEffect(() => {
     let isCancelled = false;
@@ -70,6 +70,7 @@ function ImgDetailComponent() {
           setLocalImgObj(localImgObj);
           setRenderPhase(2);
         };
+
       } catch (err) {
         if (isCancelled) return;
         if (err.message === "FailedToGetDetailObj") {
@@ -95,6 +96,8 @@ function ImgDetailComponent() {
       if (localImgObj) URL.revokeObjectURL(localImgObj.src);
     };
   }, [id]);
+
+  console.log(errMessage);
 
   return (
     <div key={id} className="imgdetail-component">
@@ -136,7 +139,6 @@ function ImgDetailComponent() {
           <UserDiv detailObj={detailObj} />
         </div>
       )}
-
     </div>
   );
 }
