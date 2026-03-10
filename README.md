@@ -37,6 +37,13 @@
   
 ## 📸 截图 / 演示
 
+| 瀑布流滚动 | 搜索与建议 |
+|:---:|:---:|
+| ![trending](screenshots/demo1.gif) | ![search](screenshots/demo2.gif) |
+
+| 响应式布局 | 图片详情 |
+|:---:|:---:|
+| ![responsive](screenshots/demo3.gif) | ![detail](screenshots/demo4.gif) |
 
 ## 📝 待办与优化方向
 
