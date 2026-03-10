@@ -1,0 +1,89 @@
+.usercard-div {
+    padding: 20px;
+    display: grid;
+    gap: 10px 20px;
+
+    color: rgba(109, 109, 109, 1);
+
+    grid-template-columns: 80px 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:
+        "avatar username"
+        "avatar website"
+        "avatar socialmedia"
+        "description description";
+}
+
+.usercard-avatar {
+    grid-area: avatar;
+}
+
+.usercard-username {
+    grid-area: username;
+}
+
+.usercard-website {
+    grid-area: website;
+}
+
+.usercard-socialmedia {
+    grid-area: socialmedia;
+}
+
+.usercard-description {
+    grid-area: description;
+}
+
+.imgdetail-component {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-right: 4px;
+
+}
+
+.img-error{
+    color:red;
+    top: 40px;
+    left: 300px;
+}
+
+.download-div,
+.info-div,
+.user-div {
+    color: rgb(125, 125, 125);
+    width: 100px;
+    height: 100px;
+}
+
+.download-btn,
+.info-btn,
+.user-btn {
+    color: inherit;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+
+.download-btn:hover,
+.info-btn:hover,
+.user-btn:hover {
+    border: none;
+    box-shadow: 0 2px 4px 0px rgb(120, 120, 120);
+}
+
+.right-part {
+    display: flex;
+    flex-direction: row;
+    gap: 1px;
+}
+
+.layout{
+    display: flex;
+}

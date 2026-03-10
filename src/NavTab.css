@@ -1,0 +1,32 @@
+.wrapper>a {
+    background-color: var(--mediumgrey);
+    color: var(--purewhite);
+    text-decoration: none;
+    font-family: Arial;
+
+    display: flex;
+    justify-content: center;
+    padding-top: 4px;
+
+    width: 100px;
+    height: 40px;
+    clip-path: polygon(17% 68%, 83% 68%, 100% 0, 0 0);
+}
+
+.wrapper {
+    width: auto;
+    height: auto;
+
+    clip-path: inset(0px -10px -10px);
+}
+
+.wrapper>a.active {
+    background-color: var(--purewhite);
+    color: rgb(0, 0, 0);
+
+}
+
+.wrapper:has(>a.active) {
+    filter: drop-shadow(0px 4px 8px);
+
+}

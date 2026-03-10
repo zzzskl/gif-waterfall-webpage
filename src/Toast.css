@@ -1,0 +1,23 @@
+@keyframes slideInFadeOut {
+    0% {
+        transform: translateX(-100%);
+        opacity: 1;
+    }
+    60% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 0;
+    }
+}
+
+.toast{
+    position: fixed;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%) ;
+    background-color: red;
+    animation: slideInFadeOut 3s ease-in-out forwards;
+}
